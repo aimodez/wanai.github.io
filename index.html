@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>WANAI Super Intelligence</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="app">
+    <header>
+        <img src="avatar.png" id="avatar">
+        <h2>WANAI Super Intelligence</h2>
+    </header>
+
+    <div id="chat"></div>
+
+    <div id="inputArea">
+        <input id="prompt" placeholder="Tanya apa saja... (suara, gambar, AI thinking)">
+        <button onclick="send()">➤</button>
+        <button onclick="startVoice()">🎤</button>
+        <input type="file" id="img" accept="image/*" onchange="vision(event)">
+    </div>
+</div>
+
+<script src="app.js"></script>
+<script src="voice.js"></script>
+<script src="vision.js"></script>
+<script src="offline-llm.js"></script>
+</body>
+</html>
